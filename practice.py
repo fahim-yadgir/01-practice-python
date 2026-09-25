@@ -123,14 +123,32 @@
 # print(even_odd(num))
 
 
-n = int(input("enter a number : "))
+# n = int(input("enter a number : "))
 
-sum = 0
+# sum = 0
 
-for i in range(1,n+1):
-    digit = n%10
-    if n%2==0:
-        sum = sum + digit
-    n=n // 10
+# for i in range(1,n+1):
+#     digit = n%10
+#     if n%2==0:
+#         sum = sum + digit
+#     n=n // 10
 
-print(f"sum of all even : {sum}")
+# print(f"sum of all even : {sum}")
+
+# n = input("enter number : ")
+
+# rev = ""
+
+# for i in n:
+#     rev = i+rev
+# print(rev)
+
+# n = input("enter number : ")
+
+# rev = n[::-1]
+
+# print(rev)
+
+n = input("enter a number : ")
+rev = int(n[::-1])
+print(rev)
