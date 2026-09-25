@@ -43,16 +43,94 @@
 # print(l.count(84))
 # print(l)
 
-import random
-n = random.randint(1,10)
-guesses = 0
-a = -1
-while(a!=n):
-    a=int(input("enter a number :"))
-    if(a>n):
-        print("lower number please ")
-    elif(a<n):
-        print("higher number please")
-    guesses += 1
+# import random
+# n = random.randint(1,10)
+# guesses = 0
+# a = -1
+# while(a!=n):
+#     a=int(input("enter a number :"))
+#     if(a>n):
+#         print("lower number please ")
+#     elif(a<n):
+#         print("higher number please")
+#     guesses += 1
 
-print(f"You guess a number in {guesses} guesses")
+# print(f"You guess a number in {guesses} guesses")
+
+# s = {1,5,86,4,7}
+
+# # s.add(90)
+# s.remove(5)
+# print(s)
+
+# def even(n):
+#     if n %2==0:
+#         print(f"number is even : {n}")
+#     else:
+#         print(f"number is odd : {n}")
+
+# n = int(input("enter a number : "))
+# even(n)
+
+# l = ["Fahim","Yadgir",9.58,"Srawget"]
+
+# i =0
+
+# while(i<len(l)):
+#     print(l[i])
+#     i+=1
+
+# n = int(input("enter a number : "))
+
+# origanal = n
+
+# rev = 0
+
+# while n >0:
+#     digit = n % 10
+#     rev=rev*10+n%10
+#     n=n//10
+
+# if origanal == rev:
+#     print(f"number is palindrom : {origanal}")
+# else:
+#     print(f"number is not palindrom : {n}")
+
+# n = int(input("enter a number"))
+
+# sum = 0 
+
+# for i in range(1,n+1):
+#     digit = n % 10
+#     if n%2!=0:
+#         sum = sum + digit
+#     n=n//10
+# print(sum)
+
+# l = "hello i am name and i am living in address and my DOB is date"
+# print(l)
+# # print(l.replace("name","Fahim").replace("address","Swarget").replace("date","1-4-2026"))
+# if "name" in l:
+#     print("this string talk about name")
+
+# def even_odd(num):
+#     if num%2==0:
+#         print(f"number is even : {num}")
+#     else:
+#         print(f"number is odd : {num}")
+
+# num = int(input("enter number : "))
+# print(even_odd(num))
+
+
+n = int(input("enter a number : "))
+
+sum = 0
+
+for i in range(1,n+1):
+    digit = n%10
+    if n%2==0:
+        sum = sum + digit
+    n=n // 10
+
+print(f"sum of all even : {sum}")
